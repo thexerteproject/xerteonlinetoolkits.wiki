@@ -1,3 +1,3 @@
 The Xerte Project has an active community of wonderful, friendly developers contributing to the software. The developer group communicate using the xerte-dev list, which you can subscribe to [[here|http://lists.nottingham.ac.uk/mailman/listinfo/xerte-dev]]. 
 
-Even if you don't write code, you can contribute: maybe you can help with testing, writing documentation or user guides, creating tutorials, working on translations, or any one of the activities that go towards producing a great piece of software. There is always work to be done.
+Even if you don't write code, you can contribute: maybe you can help with testing, writing documentation or user guides, creating tutorials, working on translations, or any one of the activities that go towards producing a great piece of software.
