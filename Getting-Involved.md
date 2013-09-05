@@ -1,1 +1,1 @@
-The Xerte Project has an active community of wonderful, friendly developers contributing to the software. The developer group communicate using the xerte-dev list, which you can subscribe to [[http://lists.nottingham.ac.uk/mailman/listinfo/xerte-dev|here]]
+The Xerte Project has an active community of wonderful, friendly developers contributing to the software. The developer group communicate using the xerte-dev list, which you can subscribe to [[here|http://lists.nottingham.ac.uk/mailman/listinfo/xerte-dev]]
