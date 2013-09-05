@@ -4,6 +4,6 @@ The software is developed along a 'scratch your own itch' philosophy, and no one
 
 * You find a developer in the community with the same itch, and the new feature gets developed.
 * You are a developer, and you undertake the work yourself, afer some discussion with the developer community.
-* If you cannot find a developer to do the work for free - and the features are considered a good idea by the developer community - you might want to consider offering a bounty for the work to be completed.
+* If you cannot find a developer to do the work for free - and yet the features are considered a good idea by the developer community - you might want to consider offering a bounty for the work to be completed.
 
 If you are a developer, wanting to develop new features in the software we highly recommend engaging with the developer community via the xerte-dev list and discussing your ideas before you jump in and start hacking at the code.
