@@ -1,0 +1,1 @@
+We are starting to use GitFlow as a workflow for development. The golden rule is that the master branch always contains production quality, tested and released code. No development takes place directly in the master branch.
