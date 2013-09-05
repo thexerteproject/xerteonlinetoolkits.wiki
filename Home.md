@@ -6,5 +6,3 @@ This wiki contains information for developers contributing to, or wanting to get
 
 [[Submitting Issues]]
 
-[[Requesting New Features]]
-
