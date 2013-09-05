@@ -1,4 +1,4 @@
-We are starting to use GitFlow as a workflow for development.
+We are starting to use GitFlow as a workflow for development. There is good information about GitFlow [[here|http://nvie.com/posts/a-successful-git-branching-model/]]. If you have any questions at all about working with the repository, talk to the xerte-dev list.
 
 The golden rule is that the master branch always contains production quality, tested and released code. No development takes place directly in the master branch.
 
