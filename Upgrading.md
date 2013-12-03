@@ -110,13 +110,9 @@ Remove the folder named setup or move it outside of the web root.
 ## Common Issues/Considerations
 
 1. Common configuration issues
-
-* Directory permissions e.g. code can’t write to user-files
-* PHP upload settings e.g. max upload set too small preventing upload of larger files such as video or importing projects exported from another installation
-* Mime types especially on Windows/IIS servers
-* xwd, rlt & rlm as mime-type 'text/xml'  possibly flv too. 
-
+    * Directory permissions e.g. code can’t write to user-files
+    * PHP upload settings e.g. max upload set too small preventing upload of larger files such as video or importing projects exported from another installation
+    * Mime types especially on Windows/IIS servers
+    * xwd, rlt & rlm as mime-type 'text/xml'  possibly flv too. 
 2. General issues with installation/upgrading
-
-* Contact Xerte technical list for free help – provide as much info as possible
-* http://lists.nottingham.ac.uk/mailman/listinfo/xerte 
+    * Contact Xerte technical list for free help – provide as much info as possible: http://lists.nottingham.ac.uk/mailman/listinfo/xerte 
