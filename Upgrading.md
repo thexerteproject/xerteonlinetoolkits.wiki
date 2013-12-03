@@ -2,7 +2,7 @@
 
 **Important:** if you are already familiar with upgrading an existing Xerte installations there are important additional steps outlined in this guide. There are also two methods outlined here:
 
-1.	Easy option – some previous files will remain duplicated in new locations
+1.	[Easy option](#Easy option) – some previous files will remain duplicated in new locations
 2.	Clean upgrade – this involves removing non-unique files before applying the updated files 
 
 **Even more important**
