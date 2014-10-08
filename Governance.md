@@ -61,6 +61,7 @@ The main channels for users seeking support are the xerte mailing list and the f
 
 ## Contribution Process
 Anyone can contribute to the project, regardless of their skills, as there are many ways to contribute. For instance, a contributor might be active on the project mailing list and issue tracker, or may offer pull requests that address bugs or introduce new features. The xerte-dev mailing list is the most appropriate place for a contributor to ask for help when making their first contribution. 
+
 It should be stressed that contributions are not necessarily technical in nature. Some of the most significant contributions to the project come in the form of events organised by community members, documentation and the sharing of examples. Simply evangelising about the project in various networks is a very significant contribution in itself.
 
 ## Decision Making Process
@@ -110,41 +111,40 @@ Those who don’t agree with the proposal and think they have a better idea shou
 Different actions require different types of approval, ranging from lazy consensus to a majority decision by the PMC. These are summarised in the table below. The section after the table describes which type of approval should be used in common situations.
 
 ### Lazy consensus
-An action with lazy consensus is implicitly allowed, unless a binding -1 vote is received. Depending on the type of action, a vote will then be called. Note that even though a binding -1 is required to prevent the action, all community members are encouraged to cast a -1 vote with supporting argument. Committers are expected to evaluate the argument and, if necessary, support it with a binding -1.
+An action with lazy consensus is implicitly allowed, unless a binding -1 vote is received. Depending on the type of action, a vote will then be called. Note that even though a binding -1 is required to prevent the action, all community members are encouraged to cast a -1 vote with supporting argument. Committers are expected to evaluate the argument and, if necessary, support it with a binding -1. 
 
 ### Lazy majority
-A lazy majority vote requires more binding +1 votes than binding -1 votes.
+A lazy majority vote requires more binding +1 votes than binding -1 votes. 72 hours is allowed for the vote.
 
 ### Consensus approval
-Consensus approval requires three binding +1 votes and no binding -1 votes.
+Consensus approval requires three binding +1 votes and no binding -1 votes. 72 hours is allowed for the vote.
 
 ### Unanimous consensus
-All of the binding votes that are cast are to be +1 and there can be no binding vetoes (-1).
+All of the binding votes that are cast are to be +1 and there can be no binding vetoes (-1). 120 hours is allowed for the vote.
 
 ### 2/3 majority
-Some strategic actions require a 2/3 majority of PMC members; in addition, 2/3 of the binding votes cast must be +1. Such actions typically affect the foundation of the project (e.g. adopting a new codebase to replace an existing product).
+Some strategic actions require a 2/3 majority of PMC members; in addition, 2/3 of the binding votes cast must be +1. Such actions typically affect the foundation of the project (e.g. adopting a new codebase to replace an existing product). 120 hours is allowed for the vote.
 
 ## When is a vote required?
 Every effort is made to allow the majority of decisions to be taken through lazy consensus. That is, simply stating one’s intentions is assumed to be enough to proceed, unless an objection is raised. However, some activities require a more formal approval process in order to ensure fully transparent decision making. The table below describes some of the actions that will require a vote. It also identifies which type of vote should be called.
 
 ### Release plan
-Defines the timetable and actions for a release. A release plan cannot be vetoed (hence lazy majority).	Lazy majority
+Defines the timetable and actions for a release. A release plan cannot be vetoed (hence lazy majority).	Needs a lazy majority.
 
 ### Product release
-When a release of one of the project’s products is ready, a vote is required to accept the release as an official release of the project. A release cannot be vetoed (hence lazy majority).	Lazy majority
+When a release of one of the project’s products is ready, a vote is required to accept the release as an official release of the project. A release cannot be vetoed (hence lazy majority). Needs a lazy majority.
 
 ### New committer
-A new committer has been proposed. Consensus approval of the PMC
+A new committer has been proposed. Needs consensus approval of the PMC.
 
 ### New PMC member
-A new PMC member has been proposed. Consensus approval of the community
+A new PMC member has been proposed. Needs consensus approval of the community.
 
 ### Committer removal
-When removal of commit privileges is sought. Unanimous consensus of the PMC
+When removal of commit privileges is sought. Needs unanimous consensus of the PMC.
 
 ### PMC member removal	
-When removal of PMC membership is sought.
-Unanimous consensus of the community
+When removal of PMC membership is sought. Needs unanimous consensus of the community.
 		
 ## Release Process
 Any ideas for a feature can be submitted by any member of the community to the list on github. The idea might be discussed on the xerte-dev list. Some ideas might be rejected at this stage. Ideas that survive have the potential to be new features. Those requesting the feature may consider how they can help bring it to fruition.
