@@ -1,5 +1,3 @@
-[[Getting Involved]]
-
 [[Governance]]
 
 [[Git Workflow]]
