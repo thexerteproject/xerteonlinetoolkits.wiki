@@ -102,38 +102,52 @@ A ‘-1’ can also indicate a veto, depending on the type of vote and who is us
 When a vote receives a ‘-1’, it is the responsibility of the community as a whole to address the objection. Such discussion will continue until the objection is either rescinded, overruled (in the case of a non-binding veto) or the proposal itself is altered in order to achieve consensus (possibly by withdrawing it altogether). In the rare circumstance that consensus cannot be achieved, the PMC will decide the forward course of action. 
 
 ## In summary
-• Those who don’t agree with the proposal and think they have a better idea should vote -1 and defend their counter-proposal.
-• Those who don’t agree but don’t have a better idea should vote -0.
-• Those who agree but will not actively assist in implementing the proposal should vote +0.
-• Those who agree and will actively assist in implementing the proposal should vote +1.
+Those who don’t agree with the proposal and think they have a better idea should vote -1 and defend their counter-proposal. Those who don’t agree but don’t have a better idea should vote -0. Those who agree but will not actively assist in implementing the proposal should vote +0. Those who agree and will actively assist in implementing the proposal should vote +1.
 
 ## Types of Approval
 Different actions require different types of approval, ranging from lazy consensus to a majority decision by the PMC. These are summarised in the table below. The section after the table describes which type of approval should be used in common situations.
 
-Type	Description	Duration
-Lazy consensus	An action with lazy consensus is implicitly allowed, unless a binding -1 vote is received. Depending on the type of action, a vote will then be called. Note that even though a binding -1 is required to prevent the action, all community members are encouraged to cast a -1 vote with supporting argument. Committers are expected to evaluate the argument and, if necessary, support it with a binding -1.
-	N/A
-Lazy majority	A lazy majority vote requires more binding +1 votes than binding -1 votes.
-	72 hours
-Consensus approval	Consensus approval requires three binding +1 votes and no binding -1 votes.
-	72 hours
-Unanimous consensus	All of the binding votes that are cast are to be +1 and there can be no binding vetoes (-1).
-	120 hours
-2/3 majority	Some strategic actions require a 2/3 majority of PMC members; in addition, 2/3 of the binding votes cast must be +1. Such actions typically affect the foundation of the project (e.g. adopting a new codebase to replace an existing product).	120 hours
-When is a vote required?
+### Lazy consensus
+An action with lazy consensus is implicitly allowed, unless a binding -1 vote is received. Depending on the type of action, a vote will then be called. Note that even though a binding -1 is required to prevent the action, all community members are encouraged to cast a -1 vote with supporting argument. Committers are expected to evaluate the argument and, if necessary, support it with a binding -1.
+
+### Lazy majority
+A lazy majority vote requires more binding +1 votes than binding -1 votes.
+
+### Consensus approval
+Consensus approval requires three binding +1 votes and no binding -1 votes.
+
+### Unanimous consensus
+All of the binding votes that are cast are to be +1 and there can be no binding vetoes (-1).
+
+### 2/3 majority
+Some strategic actions require a 2/3 majority of PMC members; in addition, 2/3 of the binding votes cast must be +1. Such actions typically affect the foundation of the project (e.g. adopting a new codebase to replace an existing product).
+
+## When is a vote required?
 Every effort is made to allow the majority of decisions to be taken through lazy consensus. That is, simply stating one’s intentions is assumed to be enough to proceed, unless an objection is raised. However, some activities require a more formal approval process in order to ensure fully transparent decision making. The table below describes some of the actions that will require a vote. It also identifies which type of vote should be called.
-Action	Description	Approval type
-Release plan	Defines the timetable and actions for a release. A release plan cannot be vetoed (hence lazy majority).	Lazy majority
-Product release	When a release of one of the project’s products is ready, a vote is required to accept the release as an official release of the project. A release cannot be vetoed (hence lazy majority).	Lazy majority
-New committer	A new committer has been proposed.	Consensus approval of the PMC
-New PMC member	A new PMC member has been proposed.	Consensus approval of the community
-Committer removal	When removal of commit privileges is sought.	Unanimous consensus of the PMC
-PMC member removal	When removal of PMC membership is sought.	Unanimous consensus of the community
+
+### Release plan
+Defines the timetable and actions for a release. A release plan cannot be vetoed (hence lazy majority).	Lazy majority
+
+### Product release
+When a release of one of the project’s products is ready, a vote is required to accept the release as an official release of the project. A release cannot be vetoed (hence lazy majority).	Lazy majority
+
+### New committer
+A new committer has been proposed. Consensus approval of the PMC
+
+### New PMC member
+A new PMC member has been proposed. Consensus approval of the community
+
+### Committer removal
+When removal of commit privileges is sought. Unanimous consensus of the PMC
+
+### PMC member removal	
+When removal of PMC membership is sought.
+Unanimous consensus of the community
 		
-Release Process
-•	Any ideas for a feature can be submitted by any member of the community to the list on github.
-•	The idea might be discussed on the xerte-dev list. Some ideas might be rejected at this stage. Ideas that survive have the potential to be new features. Those requesting the feature may consider how they can help bring it to fruition.
-•	At the beginning of a release cycle, the committers / PMC decide which features to include in the next release, and a tentative release date is established. Whilst anyone can suggest an idea, the PMC will ensure that there is resource available to make it a reality.
-•	The development work proceeds. Anything notable for testing is identified and a testing strategy defined.
-•	Testing Completes with a vote to make the release.
-•	Release is made. Housekeeping attended to – in terms of any root folder changes, NOTICE / LICENSE files, etc.
+## Release Process
+• Any ideas for a feature can be submitted by any member of the community to the list on github.
+• The idea might be discussed on the xerte-dev list. Some ideas might be rejected at this stage. Ideas that survive have the potential to be new features. Those requesting the feature may consider how they can help bring it to fruition.
+• At the beginning of a release cycle, the committers / PMC decide which features to include in the next release, and a tentative release date is established. Whilst anyone can suggest an idea, the PMC will ensure that there is resource available to make it a reality.
+• The development work proceeds. Anything notable for testing is identified and a testing strategy defined.
+• Testing Completes with a vote to make the release.
+• Release is made. Housekeeping attended to – in terms of any root folder changes, NOTICE / LICENSE files, etc.
