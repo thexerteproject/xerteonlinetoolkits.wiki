@@ -1,4 +1,3 @@
-
 ## Roles And Responsibilities
 
 ### Users
@@ -39,13 +38,7 @@ It is important to recognise that committership is a privilege, not a right. Tha
 A committer who shows an above-average level of contribution to the project, particularly with respect to its strategic direction and long-term health, may be nominated to become a member of the PMC. This role is described below. 
 
 ## Project Management Committee
-The project management committee consists of those individuals identified as ‘project owners’. The PMC is in place to ensure the smooth running of the project. PMC members are expected to review code contributions, participate in strategic planning, approve changes to the governance model and manage the project outputs. 
-Members of the PMC do not have significant authority over other members of the community, although it is the PMC that votes on new committers. It also makes decisions when community consensus cannot be reached. In addition, the PMC has access to the project’s private mailing list and its archives. This list is used for sensitive issues, such as votes for new committers and legal matters that cannot be discussed in public. It is never used for project management or planning. 
 
-Membership of the PMC is by invitation from the existing PMC members. A nomination will result in discussion and then a vote by the existing PMC members. PMC membership votes are subject to consensus approval of the current PMC members. 
-
-### PMC Chair
-The PMC Chair is a single individual, voted for by the PMC members. Once someone has been appointed Chair, they remain in that role until they choose to retire, or the PMC casts a two-thirds majority vote to remove them. The PMC Chair has no additional authority over other members of the PMC: the role is one of coordinator and facilitator. The Chair is also expected to ensure that all governance processes are adhered to, and has the casting vote when the project fails to reach consensus. 
 
 ## Support
 We are proud of the positive community that has grown around the project. All participants in the community are encouraged to provide support for new users to ensure new members are welcomed, assisted and encouraged in their contributions. Those seeking support should recognise that all support activity within the project is voluntary and is therefore provided as and when time allows.
