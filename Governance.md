@@ -145,9 +145,10 @@ When removal of PMC membership is sought.
 Unanimous consensus of the community
 		
 ## Release Process
-• Any ideas for a feature can be submitted by any member of the community to the list on github.
-• The idea might be discussed on the xerte-dev list. Some ideas might be rejected at this stage. Ideas that survive have the potential to be new features. Those requesting the feature may consider how they can help bring it to fruition.
-• At the beginning of a release cycle, the committers / PMC decide which features to include in the next release, and a tentative release date is established. Whilst anyone can suggest an idea, the PMC will ensure that there is resource available to make it a reality.
-• The development work proceeds. Anything notable for testing is identified and a testing strategy defined.
-• Testing Completes with a vote to make the release.
-• Release is made. Housekeeping attended to – in terms of any root folder changes, NOTICE / LICENSE files, etc.
+Any ideas for a feature can be submitted by any member of the community to the list on github. The idea might be discussed on the xerte-dev list. Some ideas might be rejected at this stage. Ideas that survive have the potential to be new features. Those requesting the feature may consider how they can help bring it to fruition.
+
+At the beginning of a release cycle, the committers / PMC decide which features to include in the next release, and a tentative release date is established. Whilst anyone can suggest an idea, the PMC will ensure that there is resource available to make it a reality.
+
+The development work then proceeds. Anything notable for testing is identified and a testing strategy defined.
+
+Testing Completes with a vote to make the release, and the release is made.
