@@ -1,6 +1,6 @@
 The next release is expected late 2014 or early 2015. We'd love to have your help in testing tyhe new code once it's ready, and feedback is valuable at any time. The next release to be made under the Apereo Incubation process, and is to include:
 
-### New HTML5 Editor
+#### New HTML5 Editor
 A new editor built in HTML rather than Flash.
 
 ### Media Lesson
