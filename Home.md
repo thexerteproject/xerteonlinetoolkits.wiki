@@ -8,13 +8,16 @@ The Xerte Project produces free, open-source tools for the production of interac
 All future development decisions should be based firmly in these values. The community is a meritocracy, reflecting the maturity and stability of the project. The community as a whole makes decisions about the project, and every member of the community has a say. 
 
 ### Useful Resources
-The Xerte Community website is managed by and for the user community. http://www.xerte.org.uk
+The Xerte Community website is managed by and for the user community. 
+http://www.xerte.org.uk
 
-The xerte mailing list is for users: http://lists.nottingham.ac.uk/mailman/listinfo/xerte. 
+The xerte mailing list is for users
+http://lists.nottingham.ac.uk/mailman/listinfo/xerte. 
 
 If you need help, use the xerte list, or the forums on the community website.
 
-The xerte-dev mailing list is where those contributing to the project collaborate in the software's development: http://lists.nottingham.ac.uk/mailman/listinfo/xerte-dev. Use this list if you want to participate in the wonderful community of people advancing the software.
+The xerte-dev mailing list is where those contributing to the project collaborate in the software's development. Use this list if you want to participate in the wonderful community of people advancing the software.
+http://lists.nottingham.ac.uk/mailman/listinfo/xerte-dev
 
-The xerte-for-teachers list is specifically about how to use xerte in teaching and has an emphasis on pedagogical discussions: https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=XERTEFORTEACHERS. This list is not intended to be for technical questions relating to the software.
-
+The xerte-for-teachers list is specifically about how to use xerte in teaching and has an emphasis on pedagogical discussions. This list is not intended to be for technical questions relating to the software.
+https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=XERTEFORTEACHERS
