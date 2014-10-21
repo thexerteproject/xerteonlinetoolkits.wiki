@@ -11,7 +11,7 @@ All future development decisions should be based firmly in these values. The com
 The Xerte Community website is managed by and for the user community. 
 http://www.xerte.org.uk
 
-The xerte mailing list is for users
+The xerte mailing list is for users.
 http://lists.nottingham.ac.uk/mailman/listinfo/xerte. 
 
 If you need help, use the xerte list, or the forums on the community website.
