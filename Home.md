@@ -6,3 +6,7 @@ The Xerte Project is a meritocratic, consensus-based community project. Anyone w
 The Xerte Project produces free, open-source tools for the production of interactive learning materials. The project emphasises ease-of-use for non-technical users, whilst at the same time providing powerful tools for developers, and providing best in class accessibility. Developments are based on real world use cases identified by the user community. The project fosters a positive, supportive and friendly community of users and developers. 
 
 All future development decisions should be based firmly in these values. The community is a meritocracy, reflecting the maturity and stability of the project. The community as a whole makes decisions about the project, and every member of the community has a say. 
+
+### Useful Resources
+The Xerte Community website is managed by and for the user community. http://www.xerte.org.uk
+
